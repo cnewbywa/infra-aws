@@ -10,3 +10,7 @@ Plans: https://github.com/cnewbywa/platform-plans (read-only mirror).
 ## Non-negotiables
 
 - No stored credentials; aws-test is on demand and aws-prod stays code only.
+
+## Skills
+
+- Skill stack: core, review (from `ai-skills`).
